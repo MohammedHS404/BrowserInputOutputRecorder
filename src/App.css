@@ -1,0 +1,232 @@
+/* Web Recorder Styles */
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  color: #333;
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+main {
+  margin-bottom: 2rem;
+}
+
+.test-audio-section {
+  background: #e7f3ff;
+  border: 2px solid #007bff;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.test-audio-section h3 {
+  margin: 0 0 10px 0;
+  color: #007bff;
+  font-size: 18px;
+}
+
+.test-audio-section p {
+  margin: 0 0 15px 0;
+  color: #333;
+  font-size: 14px;
+}
+
+.test-audio-section audio {
+  width: 100%;
+  max-width: 400px;
+}
+
+.controls {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.source-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.recording-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.recording-controls p {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.controls button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  min-width: 160px;
+}
+
+.controls button:hover {
+  background: #0056b3;
+}
+
+.controls button:active {
+  background: #004494;
+}
+
+.reset-btn {
+  background: #6c757d !important;
+  font-size: 14px !important;
+  padding: 8px 16px !important;
+  min-width: auto !important;
+}
+
+.reset-btn:hover {
+  background: #5a6268 !important;
+}
+
+.error {
+  background: #f8d7da;
+  color: #721c24;
+  padding: 16px;
+  border-radius: 6px;
+  border: 1px solid #f5c6cb;
+  margin: 1rem 0;
+}
+
+#recordings {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#recordings li {
+  background: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.recording-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 140px;
+}
+
+.source-icon {
+  font-size: 20px;
+}
+
+.source-label {
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+#recordings audio {
+  flex: 1;
+  min-width: 200px;
+}
+
+#recordings a {
+  background: #28a745;
+  color: white;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+#recordings a:hover {
+  background: #218838;
+}
+
+footer {
+  text-align: center;
+  padding-top: 2rem;
+  border-top: 1px solid #dee2e6;
+  color: #6c757d;
+  font-size: 14px;
+}
+
+footer a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .app {
+    padding: 1rem;
+  }
+  
+  header h1 {
+    font-size: 2rem;
+  }
+  
+  .test-audio-section {
+    padding: 15px;
+    margin-bottom: 1.5rem;
+  }
+  
+  .test-audio-section h3 {
+    font-size: 16px;
+  }
+  
+  .source-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .source-buttons button {
+    width: 100%;
+    max-width: 200px;
+  }
+  
+  #recordings li {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .recording-info {
+    justify-content: center;
+    min-width: auto;
+  }
+  
+  #recordings audio {
+    width: 100%;
+  }
+}
